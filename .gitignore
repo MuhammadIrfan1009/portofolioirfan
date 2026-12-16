@@ -1,5 +1,15 @@
 node_modules
 dist
+.env
+.env.*
 .DS_Store
+desktop.ini
+Thumbs.db
 *.log
-
+*.zip
+*.ZIP
+github.txt
+deployment.txt
+PenggunaanAi.txt
+ScreenshotPenggunaanAgents/
+ScreenshotPenggunaanAIChat/
